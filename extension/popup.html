@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tab Roundup</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon-48.png" alt="" class="logo" />
+    <h1>Tab Roundup</h1>
+  </div>
+
+  <p id="count" class="count"></p>
+
+  <div id="empty-state" class="empty-state" hidden>
+    No DoorDash tabs open — go browse some restaurants!
+  </div>
+
+  <ul id="tab-list" class="tab-list"></ul>
+
+  <button id="download-btn" class="download-btn" hidden>
+    Download dinner-options.html
+  </button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
